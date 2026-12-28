@@ -74,16 +74,6 @@ const initialProjects = [
     liveLink: '',
     featured: true,
   },
-  {
-    title: 'Python Course & Automation Suite',
-    description: 'Comprehensive suite of 50+ modular Python algorithms, data structure implementations, automation scripts, web scrapers, and GUI utility tools.',
-    image: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=800&auto=format&fit=crop',
-    techStack: ['Python', 'OOP', 'Data Structures', 'Automation'],
-    category: 'Python',
-    githubLink: 'https://github.com/anuj-cs16/Python-course',
-    liveLink: '',
-    featured: false,
-  },
 ];
 
 const seedData = async (force = false) => {
