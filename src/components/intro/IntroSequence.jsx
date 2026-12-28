@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import LoadingWindow from './LoadingWindow';
+import CinematicLoader from './CinematicLoader';
 import './intro.css';
 
 const IntroSequence = ({ onComplete }) => {
@@ -22,14 +22,14 @@ const IntroSequence = ({ onComplete }) => {
           onComplete();
         }
       }}
-      className="fixed inset-0 w-full h-full z-50 bg-[#050814] intro-container select-none overflow-hidden"
+      className="fixed inset-0 w-full h-full z-50 intro-container select-none overflow-hidden"
+      style={{ background: '#030712' }}
     >
       {stage === 'loading' && (
-        <LoadingWindow onFinished={handleLoadingFinished} />
+        <CinematicLoader onFinished={handleLoadingFinished} />
       )}
     </motion.div>
   );
 };
 
 export default IntroSequence;
-
