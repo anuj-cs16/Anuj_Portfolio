@@ -71,7 +71,7 @@ const Hero = () => {
               View My Work <FaArrowRight size={14} />
             </button>
             <a
-              href="/cv.pdf"
+              href="/cv.pdf?v=20261229"
               download="Anuj_Dubey_CV.pdf"
               className="btn-neon-purple px-7 py-3.5 rounded-xl font-semibold text-sm flex items-center gap-2 cursor-pointer"
             >
